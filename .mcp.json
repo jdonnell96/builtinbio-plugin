@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "builtinbio": {
+      "type": "http",
+      "url": "https://builtinbio.com/api/mcp"
+    }
+  }
+}
